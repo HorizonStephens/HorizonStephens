@@ -1,16 +1,13 @@
-## Hi there 👋
+# Greetings, I'm HorizonStephens
 
-<!--
-**HorizonStephens/HorizonStephens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Exploring compilers and runtimes
 
-Here are some ideas to get you started:
+Hey there! Thinking about type systems. Mostly Elixir. Loves film photography and podcasts. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**These days:** Exploring databases; Building a self-hosted dashboard.
+
+**Off-screen:** Enjoys history and sci-fi movies. A firm believer in good documentation.
+
+**Fun fact:** I have rewritten this README more than once.
+
+**A few things about me:** Computer engineering student · Perl.
